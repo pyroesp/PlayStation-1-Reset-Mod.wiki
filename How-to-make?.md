@@ -1,8 +1,7 @@
 So you want to make it yourself, awesome!  
 
 You'll need a few things beforehand though:  
-* Microchip PIC microcontroller, used for flashing the firmware. At the time of writing I use the PICKit3.  
-But any programmer than can flash a PIC16F18325 is fine.
+* Microchip PIC microcontroller, used for flashing the firmware. At the time of writing I use the PICKit3. But any programmer than can flash a PIC16F18325 is fine.
 * Soldering iron and solder  
 * Components, see the parts list below  
 * PCB, see below  
