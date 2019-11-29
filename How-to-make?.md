@@ -4,7 +4,7 @@ You'll need a few things beforehand though:
 * Soldering iron and solder  
 * Components, see the parts list below  
 * PCB, see below  
-* Microchip PIC microcontroller, used for flashing the firmware
+* Microchip PIC microcontroller programmer, used for flashing the firmware
 
 
 ## Parts list:  
@@ -25,7 +25,16 @@ If you don't have a lot of experience soldering I recommend going for the 1206.
 ## PCB  
 
 To make the PCB you can go to your PCB manufacturer of choice, but I'll be showing the settings for a JLCPCB order:  
-Be aware that this is **NOT** lead-free.  
+Be aware that this is **NOT** lead-free, unless you change that option.  
   
 ![JLCPCB settings](https://camo.githubusercontent.com/474fc647fabbd12b86b75a2158071ab13f2add03/68747470733a2f2f692e696d6775722e636f6d2f6130554b506f592e706e67)
 
+Assemble the PCB with the two parts and you're ready for flashing the firmware.
+
+## PIC microcontroller programmer
+
+At the time of writing I'm using a PICKit3 from Microchip, but PICKit4 is already out. There are other, cheaper alternatives but I'll let you decide which one you want.  
+
+To flash the firmware (hex file) into the microcontroller you need to connect the PCB to the PICKit3.  
+The backside of the PCB has five connection that match Microchip's In-Circuit Serial Programming (ICSP) pinout.  
+![pcb backside](https://github.com/pyroesp/PlayStation-1-Reset-Mod/blob/master/pictures/mod/pcb%20-%20bottom.png?raw=true)
