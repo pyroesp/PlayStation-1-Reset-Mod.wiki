@@ -2,13 +2,13 @@ So you want to make it yourself, awesome!
 
 You'll need a few things beforehand though:  
 * Microchip PIC microcontroller, used for flashing the firmware. At the time of writing I use the PICKit3.  
+But any programmer than can flash a PIC16F18325 is fine.
 * Soldering iron and solder  
 * Components, see the parts list below  
 * PCB, see below  
 
-<br/>
-## Parts list:
-***
+
+## Parts list:  
 
 Only two components needed for this mod: the microcontroller and **one** capacitor.  
 \***Note:** Digikey links are for reference. Go to your electronics supplier of choice.  
@@ -22,9 +22,10 @@ Only two components needed for this mod: the microcontroller and **one** capacit
 
 If you don't have a lot of experience soldering I recommend going for the 1206.  
 
-<br/>
-## PCB
-***
 
+## PCB  
 
-
+To make the PCB you can go to your PCB manufacturer of choice, but I'll be showing the settings for a JLCPCB order:  
+Be aware that this is **NOT** lead-free.  
+  
+![JLCPCB settings](https://camo.githubusercontent.com/474fc647fabbd12b86b75a2158071ab13f2add03/68747470733a2f2f692e696d6775722e636f6d2f6130554b506f592e706e67)
