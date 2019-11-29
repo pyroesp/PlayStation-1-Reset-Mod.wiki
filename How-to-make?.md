@@ -7,8 +7,8 @@ You'll need a few things beforehand though:
 * PCB, see below  
 
 <br/>
-Parts list:
------------
+## Parts list:
+***
 
 Only two components needed for this mod: the microcontroller and **one** capacitor.  
 \***Note:** Digikey links are for reference. Go to your electronics supplier of choice.  
@@ -23,7 +23,8 @@ Only two components needed for this mod: the microcontroller and **one** capacit
 If you don't have a lot of experience soldering I recommend going for the 1206.  
 
 <br/>
-PCB
---------
+## PCB
+***
+
 
 
