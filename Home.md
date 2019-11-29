@@ -1,0 +1,17 @@
+Welcome to the PlayStation 1 reset mod wiki!  
+
+Disclaimer
+----------  
+I'm not responsible if you mess up the mod and blow up your PlayStation 1.  
+If you don't know what you're doing, go to someone that does.   
+
+Do **NOT** reset whilst you're saving data. If you do, you'll most likely corrupt your game save and/or your memory card.  
+You have been warned.   
+
+Table of Contents
+-----------------
+
+* How to make?
+* Where to buy?
+* Install Guide
+* Credits
