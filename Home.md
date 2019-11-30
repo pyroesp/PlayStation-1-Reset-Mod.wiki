@@ -14,4 +14,4 @@ Table of Contents
 * [How to make?](https://github.com/pyroesp/PlayStation-1-Reset-Mod/wiki/How-to-make%3F)
 * [Where to buy?](https://github.com/pyroesp/PlayStation-1-Reset-Mod/wiki/Where-to-buy%3F)
 * [Install Guide]
-* [Credits]
+* [Credits](https://github.com/pyroesp/PlayStation-1-Reset-Mod/wiki/Credits)
