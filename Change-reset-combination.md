@@ -9,7 +9,8 @@ See the following section on how to change the reset combination.
 
 Once that's done, just compile the source code. This will create a hex file where the project has been saved.  
 
-***Note**: I recommend disconnecting the 3.5V from the PlayStation so that the motherboard doesn't get powered by the programmer during flashing of the firmware.  
+***Note**: If the mod is already installed in the PlayStation, I do recommend disconnecting the 3.5V.  
+This it to prevent the motherboard from being powered by the programmer during flashing of the firmware.  
 
 Use that hex file to flash the PIC microcontroller on the mod.  
 
