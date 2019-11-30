@@ -1,6 +1,6 @@
 ### Proof of concept and improvements:  
 
-**ATMEGA328P, aka Arduino Nano - Polling (Arduino IDE 1.8.9)**:
+**ATMEGA328P, aka Arduino Nano - Polling (Arduino IDE 1.8.9)**:  
 This is the first working proof of concept that was done on an Arduino Nano.  
 The program used a polling method to read data and cmd between PS1 and controller every rising edge of the clock signal.  
 
@@ -16,6 +16,6 @@ This version is the original way I wanted to program this, but couldn't because 
 
 ### Final version
 
-**PIC16F18325 - SPI interrupt (MPLABX IDE v5.25)**:
+**PIC16F18325 - SPI interrupt (MPLABX IDE v5.25)**:  
 I looked at the cheapest microchip microcontroller that had two SPI modules. The 16F18325 was the first one that popped up in the search IIRC.  
 I adapted the ATMEGA328PB - SPI interrupt to work with the PIC mcu.  
