@@ -6,6 +6,7 @@ You'll need a few things beforehand though:
 * The PCB for the mod
 * A Microchip PIC microcontroller programmer, used for flashing the firmware
 
+There's a huge advantage in making your own. You can modify the reset combination to your liking.
 
 ## Parts list:  
 
