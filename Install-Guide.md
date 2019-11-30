@@ -7,8 +7,8 @@ All of them have to be connected to work.
 There are different motherboard models of the PlayStation 1.  
 You can find the model number somewhere on the motherboard. This model starts with 'PU-' and then a number.
 
-Here's a list of images showing where to solder the mod contacts to.
-*[PU-8 by Damn-Deal-Done](https://raw.githubusercontent.com/pyroesp/PlayStation-1-Reset-Mod/master/pictures/guide/playstation-igr-scph-100x-pu-8.jpg)
-*[PU-18 by Damn-Deal-Done](https://raw.githubusercontent.com/pyroesp/PlayStation-1-Reset-Mod/master/pictures/guide/playstation-igr-scph-550x-pu-18.jpg)
-*[PU-20 by Damn-Deal-Done](https://raw.githubusercontent.com/pyroesp/PlayStation-1-Reset-Mod/master/pictures/guide/playstation-igr-scph-700x-pu-20.jpg)
-*[PU-22 by Damn-Deal-Done](https://raw.githubusercontent.com/pyroesp/PlayStation-1-Reset-Mod/master/pictures/guide/playstation-igr-scph-750x-pu-22.jpg)
+Here's a list of images showing where to solder the mod contacts to.  
+*[PU-8 by Damn-Deal-Done](https://raw.githubusercontent.com/pyroesp/PlayStation-1-Reset-Mod/master/pictures/guide/playstation-igr-scph-100x-pu-8.jpg)  
+*[PU-18 by Damn-Deal-Done](https://raw.githubusercontent.com/pyroesp/PlayStation-1-Reset-Mod/master/pictures/guide/playstation-igr-scph-550x-pu-18.jpg)  
+*[PU-20 by Damn-Deal-Done](https://raw.githubusercontent.com/pyroesp/PlayStation-1-Reset-Mod/master/pictures/guide/playstation-igr-scph-700x-pu-20.jpg)  
+*[PU-22 by Damn-Deal-Done](https://raw.githubusercontent.com/pyroesp/PlayStation-1-Reset-Mod/master/pictures/guide/playstation-igr-scph-750x-pu-22.jpg)  
