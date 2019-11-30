@@ -13,3 +13,5 @@ Here's a list of images showing where to solder the mod contacts to.
 * [PU-18 by Damn-Deal-Done](https://raw.githubusercontent.com/pyroesp/PlayStation-1-Reset-Mod/master/pictures/guide/playstation-igr-scph-550x-pu-18.jpg)  
 * [PU-20 by Damn-Deal-Done](https://raw.githubusercontent.com/pyroesp/PlayStation-1-Reset-Mod/master/pictures/guide/playstation-igr-scph-700x-pu-20.jpg)  
 * [PU-22 by Damn-Deal-Done](https://raw.githubusercontent.com/pyroesp/PlayStation-1-Reset-Mod/master/pictures/guide/playstation-igr-scph-750x-pu-22.jpg)  
+
+***Note**: At the time of writing these guides have not been verified yet.
