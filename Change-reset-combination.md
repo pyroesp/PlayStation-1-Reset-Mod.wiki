@@ -1,4 +1,4 @@
-This section of the wiki is for people that own a Microchip PIC microcontroller.  
+This section of the wiki is for people that own a Microchip PIC microcontroller programmer.  
 
 For this you'll need the source code to the mod and MPLAB X IDE with the XC8 compiler (free version).
 
