@@ -1,5 +1,3 @@
-## Credits
-
 * NO$CASH for his amazing work and free documentation on the PSX
 * Cybdyn System for the PSIO
 * Damn-Deal-Done for the high resolution guides for the PU-8, PU-18, PU-20 and PU-22 motherboards
