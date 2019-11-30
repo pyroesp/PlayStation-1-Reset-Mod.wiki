@@ -4,11 +4,12 @@ For this you'll need the source code to the mod and MPLAB X IDE with the XC8 com
 
 ## MPLAB X IDE project  
 When opening the IDE, create a new project selecting the PIC16F18325 and the XC8 compiler.  
-Add the source code to the mod to the project as the main file.  
+Add the source code of the mod to the project as the main file.  
 See the following section on how to change the reset combination.  
 
 Once that's done, just compile the source code. This will create a hex file where the project has been saved.  
-Use that to flash the PIC microcontroller on the mod.  
+***Note**: I recommend disconnecting the 3.5V from the PlayStation so that the motherboard doesn't get powered by the programmer during flashing of the firmware.  
+Use that hex file to flash the PIC microcontroller on the mod.  
 
 ## Changing combination  
 Find these two definitions in the source code:  
