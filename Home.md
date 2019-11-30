@@ -11,7 +11,7 @@ You have been warned.
 Table of Contents
 -----------------
 
-* How to make?
+* [How to make?](https://github.com/pyroesp/PlayStation-1-Reset-Mod/wiki/How-to-make%3F)
 * Where to buy?
 * Install Guide
 * Credits
