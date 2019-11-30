@@ -1,5 +1,6 @@
 Installing the mod is fairly trivial.  
 There are seven contact points on the front of the PCB you need to solder on the motherboard of your PlayStation 1.  
+
 All of them have to be connected to work.  
 
 ![pcb front](https://raw.githubusercontent.com/pyroesp/PlayStation-1-Reset-Mod/master/pictures/mod/pcb%20-%20front.png)
