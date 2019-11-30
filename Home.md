@@ -23,3 +23,6 @@ You have been warned.
 * [Versions](https://github.com/pyroesp/PlayStation-1-Reset-Mod/wiki/Versions)
 * [Change combination](https://github.com/pyroesp/PlayStation-1-Reset-Mod/wiki/Change-combination)
 * [Credits](https://github.com/pyroesp/PlayStation-1-Reset-Mod/wiki/Credits)
+
+## License
+This project is licensed with the Creative Commoons Attribution-ShareAlike 4.0 International, see license file for more info.
