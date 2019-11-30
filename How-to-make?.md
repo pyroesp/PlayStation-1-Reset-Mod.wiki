@@ -3,8 +3,8 @@ So you want to make it yourself, awesome!
 You'll need a few things beforehand though:  
 * Soldering iron and solder  
 * Components, see the parts list below  
-* PCB, see below  
-* Microchip PIC microcontroller programmer, used for flashing the firmware
+* The PCB for the mod
+* A Microchip PIC microcontroller programmer, used for flashing the firmware
 
 
 ## Parts list:  
@@ -33,8 +33,27 @@ Assemble the PCB with the two parts and you're ready for flashing the firmware.
 
 ## PIC microcontroller programmer
 
-At the time of writing I'm using a PICKit3 from Microchip, but PICKit4 is already out. There are other, cheaper alternatives but I'll let you decide which one you want.  
+At the time of writing I'm using a [PICKit3](https://www.microchip.com/Developmenttools/ProductDetails/PG164130) from Microchip, but [PICKit4](https://www.microchip.com/developmenttools/ProductDetails/PG164140) is already out. There are other, maybe cheaper alternatives but I'll let you decide which one you want. As long as it can flash the PIC16F18325.  
+
+If you're going to use a PICKit, then you'll need the [Integrated Programming Environment (IPE)](https://www.microchip.com/mplab/mplab-integrated-programming-environment) tool from Microchip.  
+You can find the IPE tool by downloading the [MPLAB X IDE](https://www.microchip.com/mplab/mplab-x-ide).
 
 To flash the firmware (hex file) into the microcontroller you need to connect the PCB to the PICKit3.  
 The backside of the PCB has five connection that match Microchip's In-Circuit Serial Programming (ICSP) pinout.  
-![pcb backside](https://github.com/pyroesp/PlayStation-1-Reset-Mod/blob/master/pictures/mod/pcb%20-%20bottom.png?raw=true)
+![pcb backside](https://github.com/pyroesp/PlayStation-1-Reset-Mod/blob/master/pictures/mod/pcb%20-%20bottom.png?raw=true)  
+
+![PICKit3 pinout](https://i.imgur.com/ANd5X2A.png)  
+
+Then connect the PICKit to the PC. The driver should have been installed when installing MPLAB X.  
+You can set IPE to an advanced mode. In this mode you get many more options.  
+There are three options you need to set in the power menu:
+* Set the VDD voltage to 3.5V 
+* Power target circuit needs to be set  
+* Set the programming mode to high voltage mode  
+
+![IPE settings](https://camo.githubusercontent.com/76242e72ac9458de73179028b24da5f79004369e/68747470733a2f2f692e696d6775722e636f6d2f376a397a6171662e706e67)  
+
+On the 'main menu' you can connect the PICKit if it's not done automatically.  
+The device should be set to PIC16F18325.  
+
+Lastly you just need to select the firmware file and program it.
