@@ -14,7 +14,7 @@ Table of Contents
 
 * [How to make?](https://github.com/pyroesp/PlayStation-1-Reset-Mod/wiki/How-to-make%3F)
 * [Where to buy?](https://github.com/pyroesp/PlayStation-1-Reset-Mod/wiki/Where-to-buy%3F)
-* [Change reset combination](https://github.com/pyroesp/PlayStation-1-Reset-Mod/wiki/Change-reset-combination)
+* [Change combination](https://github.com/pyroesp/PlayStation-1-Reset-Mod/wiki/Change-combination)
 * [Install Guide](https://github.com/pyroesp/PlayStation-1-Reset-Mod/wiki/Install-Guide)
 * [Versions](https://github.com/pyroesp/PlayStation-1-Reset-Mod/wiki/Versions)
 * [Credits](https://github.com/pyroesp/PlayStation-1-Reset-Mod/wiki/Credits)
