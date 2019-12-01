@@ -15,13 +15,6 @@ If you don't know what you're doing, go to someone that does.
 Do **NOT** reset whilst you're saving data. If you do, you'll most likely corrupt your game save and/or your memory card.  
 You have been warned.   
 
-## Youtube
-
-Checkout my video demonstrating the PlayStation 1 reset mod here:  
-[![](http://img.youtube.com/vi/dBLZW0fIh68/0.jpg)](http://www.youtube.com/watch?v=dBLZW0fIh68 "")
-
-And if you're interested in knowing how I got to that point, here's [a 6 part video playlist](https://www.youtube.com/playlist?list=PLGaX4WJGgdHiliTw9mCHme-9vNLV6fG6E) where I go from the Arduino Nano to a PIC16F18325 and a schematic with PCB.  
-
 ## Table of Contents
 
 * [How to make?](https://github.com/pyroesp/PlayStation-1-Reset-Mod/wiki/How-to-make%3F)
@@ -30,6 +23,13 @@ And if you're interested in knowing how I got to that point, here's [a 6 part vi
 * [Versions](https://github.com/pyroesp/PlayStation-1-Reset-Mod/wiki/Versions)
 * [Change combination](https://github.com/pyroesp/PlayStation-1-Reset-Mod/wiki/Change-combination)
 * [Credits](https://github.com/pyroesp/PlayStation-1-Reset-Mod/wiki/Credits)
+
+## Youtube
+
+Checkout my video demonstrating the PlayStation 1 reset mod here:  
+[![](http://img.youtube.com/vi/dBLZW0fIh68/0.jpg)](http://www.youtube.com/watch?v=dBLZW0fIh68 "")
+
+And if you're interested in knowing how I got to that point, here's [a 6 part video playlist](https://www.youtube.com/playlist?list=PLGaX4WJGgdHiliTw9mCHme-9vNLV6fG6E) where I go from the Arduino Nano to a PIC16F18325 and a schematic with PCB.  
 
 ## License
 This project is licensed with the Creative Commoons Attribution-ShareAlike 4.0 International, see license file for more info.
