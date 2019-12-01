@@ -18,7 +18,7 @@ You have been warned.
 ## Youtube
 
 Checkout my video demonstrating the PlayStation 1 reset mod here:  
-[![](http://img.youtube.com/vi/lb_uCGyv6pY/0.jpg)](http://www.youtube.com/watch?v=lb_uCGyv6pY "")
+[![](http://img.youtube.com/vi/dBLZW0fIh68/0.jpg)](http://www.youtube.com/watch?v=dBLZW0fIh68 "")
 
 ## Table of Contents
 
