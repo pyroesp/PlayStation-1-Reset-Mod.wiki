@@ -20,6 +20,8 @@ You have been warned.
 Checkout my video demonstrating the PlayStation 1 reset mod here:  
 [![](http://img.youtube.com/vi/dBLZW0fIh68/0.jpg)](http://www.youtube.com/watch?v=dBLZW0fIh68 "")
 
+And if you're interested in knowing how I got to that point, here's [a 6 part video playlist](https://www.youtube.com/playlist?list=PLGaX4WJGgdHiliTw9mCHme-9vNLV6fG6E) where I go from the Arduino Nano to a PIC16F18325 and a schematic with PCB.  
+
 ## Table of Contents
 
 * [How to make?](https://github.com/pyroesp/PlayStation-1-Reset-Mod/wiki/How-to-make%3F)
