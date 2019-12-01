@@ -8,7 +8,7 @@ The default reset combination is **Select + Start + L2 + R2** for digital and an
 **A + B + Trigger** for GUNCON controller.  
 
 ## Disclaimer
-I or anyone contributing to this mod are not responsible to whatever happens to your PlayStation 1 after installing or removing it.  
+I, or anyone contributing to this mod, am not responsible to whatever happens to your PlayStation 1 after installing or removing it.  
 You do this at your own risk.  
 If you don't know what you're doing, go to someone that does.   
 
