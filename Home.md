@@ -2,7 +2,7 @@ Welcome to the PlayStation 1 reset mod wiki!
 
 
 The PlayStation 1 reset mod allows you to reset the PlayStation 1 through a combination of button presses.  
-This is particularly useful if you own a PSIO from Cybdyn System and want to get back to the PSIO menu.  
+This is particularly useful if you own a PSIO from Cybdyn System and want to get back to the PSIO menu without getting up from your couch.  
 
 The default reset combination is **Select + Start + L2 + R2** for digital and analog controllers.  
 **A + B + Trigger** for GUNCON controller.  
