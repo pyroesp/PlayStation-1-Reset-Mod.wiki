@@ -15,6 +15,11 @@ If you don't know what you're doing, go to someone that does.
 Do **NOT** reset whilst you're saving data. If you do, you'll most likely corrupt your game save and/or your memory card.  
 You have been warned.   
 
+## Youtube
+
+Checkout my video demonstrating the PlayStation 1 reset mod here:  
+[![](http://img.youtube.com/vi/lb_uCGyv6pY/0.jpg)](http://www.youtube.com/watch?v=lb_uCGyv6pY "")
+
 ## Table of Contents
 
 * [How to make?](https://github.com/pyroesp/PlayStation-1-Reset-Mod/wiki/How-to-make%3F)
