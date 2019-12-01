@@ -19,3 +19,4 @@ Here's a non-exhaustive list of images showing where to solder the mod contacts 
 If your model is not listed above, you can try to follow this picture showing the pinout of the flat flex cable connector to the controller board, to find suitable connections for the mod.
 
 ![controller pin map](https://raw.githubusercontent.com/pyroesp/PlayStation-1-Reset-Mod/master/pictures/guide/playstation-controller-pin-map.jpg)
+*Image by Damn-Deal-Done
