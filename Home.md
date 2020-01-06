@@ -29,7 +29,7 @@ You have been warned.
 Checkout my video demonstrating the PlayStation 1 reset mod here:  
 [![](http://img.youtube.com/vi/dBLZW0fIh68/0.jpg)](http://www.youtube.com/watch?v=dBLZW0fIh68 "")
 
-And if you're interested in knowing how I got to that point, here's [a 6 part video playlist](https://www.youtube.com/playlist?list=PLGaX4WJGgdHiliTw9mCHme-9vNLV6fG6E) where I go from the Arduino Nano to a PIC16F18325 and a schematic with PCB.  
+And if you're interested in knowing how I got to that point, here's [an 8 part video playlist](https://www.youtube.com/playlist?list=PLGaX4WJGgdHiliTw9mCHme-9vNLV6fG6E) where I go from the Arduino Nano to a PIC16F18325 and a schematic with PCB.  
 
 ## License
 This project is licensed with the Creative Commoons Attribution-ShareAlike 4.0 International, see license file for more info.
