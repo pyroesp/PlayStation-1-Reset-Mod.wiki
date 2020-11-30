@@ -21,6 +21,7 @@ You have been warned.
 * [How to make?](https://github.com/pyroesp/PlayStation-1-Reset-Mod/wiki/How-to-make%3F)
 * [Where to buy?](https://github.com/pyroesp/PlayStation-1-Reset-Mod/wiki/Where-to-buy%3F)
 * [Install Guide](https://github.com/pyroesp/PlayStation-1-Reset-Mod/wiki/Install-Guide)
+* [xStation Upgrade](https://github.com/pyroesp/PlayStation-1-Reset-Mod/wiki/xStation-upgrade)
 * [Versions](https://github.com/pyroesp/PlayStation-1-Reset-Mod/wiki/Versions)
 * [Change combination](https://github.com/pyroesp/PlayStation-1-Reset-Mod/wiki/Change-combination)
 * [Credits](https://github.com/pyroesp/PlayStation-1-Reset-Mod/wiki/Credits)
