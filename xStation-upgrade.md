@@ -18,11 +18,14 @@ The transistor is just a jellybean NPN: BC547, S9014, ... I've used an S9014 bec
 
 R3 and R4 are 500 Ohm on my test, but 1k should be ok too.  
 
-Here's what the PCB looks like. You probably don't need a PCB as large as the test I've built, or a PCB at all, depending on you soldering skills.  
+Here's what the PCB looks like. You probably don't need a PCB as large as the test I've built or a PCB at all, depending on your soldering skills.  
+I'll let you figure out where to best place this inside the PlayStation.  
 
 ![](https://raw.githubusercontent.com/pyroesp/PlayStation-1-Reset-Mod/master/pictures/pulse%20extender/pulse%20extender%20pcb.jpg)  
 
 ![](https://raw.githubusercontent.com/pyroesp/PlayStation-1-Reset-Mod/master/pictures/pulse%20extender/pulse%20extender%20scope.jpg)  
+
+If there's any questions about this feel free to contact me on twitter.  
 
 **Note:** If you're unsure which firmware version you have, try the xStation button combination **Select + Cross + R2 + L2**.  
 If the PlayStation resets then you have V1.2, if not then you have V1.1.  
