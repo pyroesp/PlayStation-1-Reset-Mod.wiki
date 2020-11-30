@@ -5,7 +5,7 @@ The PlayStation 1 reset mod allows you to reset the PlayStation 1 through a comb
 This is particularly useful if you own a PSIO from Cybdyn System and want to get back to the PSIO menu without getting up from your couch.  
 
 The default reset combination is **Select + Start + L2 + R2** for digital and analog controllers, **A + B + Trigger** for a GUNCON.  
-Since V1.2 the **Select + Cross + L2 + R2** combination is used for a long reset pulse to add support for the [xStation](https://github.com/x-station/xstation-releases) by @ramapcsx2 on github / @_ramapcsx2 on twitter.  
+Since V1.2 the **Select + Cross + L2 + R2** combination has been added. It's used for a long reset pulse to add support for the [xStation](https://github.com/x-station/xstation-releases) by @ramapcsx2 on github / @_ramapcsx2 on twitter.  
 
 ## Disclaimer
 Anyone contributing to this mod is in no way responsible to whatever happens to your PlayStation 1 after installing or removing it.  
