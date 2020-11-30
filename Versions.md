@@ -19,3 +19,7 @@ This version is the original way I wanted to program this, but couldn't because 
 **PIC16F18325 - SPI interrupt (MPLABX IDE v5.25)**:  
 I looked at the cheapest microchip microcontroller that had two SPI modules. The 16F18325 was the first one that popped up in the search IIRC.  
 I adapted the ATMEGA328PB - SPI interrupt to work with the PIC mcu.  
+
+* V1.0 was the first release but had an I/O bug
+* V1.1 fixed above IO bug
+* V1.2 added support for the xStation by adding a new reset combination
