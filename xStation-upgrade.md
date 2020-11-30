@@ -21,5 +21,5 @@ Here's what the PCB looks like. You probably don't need a PCB as large as the te
 ![](https://pbs.twimg.com/media/EoBUqHsXUA4r1ZZ?format=jpg&name=4096x4096)
 ![](https://pbs.twimg.com/media/EoBUrF7W4AMWjHs?format=jpg&name=large)
 
-**Note: ** If you're unsure which firmware version you have, try the xStation button combination **Select + Cross + R2 + L2**.  
+**Note:** If you're unsure which firmware version you have, try the xStation button combination **Select + Cross + R2 + L2**.  
 If the PlayStation resets then you have V1.2, if not then you have V1.1.
