@@ -18,8 +18,9 @@ R3 and R4 are 500 Ohm on my test, but 1k should be ok too.
 
 Here's what the PCB looks like. You probably don't need a PCB as large as the test I've built, or a PCB at all, depending on you soldering skills.  
 
-![](https://pbs.twimg.com/media/EoBUqHsXUA4r1ZZ?format=jpg&name=4096x4096)
-![](https://pbs.twimg.com/media/EoBUrF7W4AMWjHs?format=jpg&name=large)
+![](https://pbs.twimg.com/media/EoBUqHsXUA4r1ZZ?format=jpg&name=4096x4096)  
+
+![](https://pbs.twimg.com/media/EoBUrF7W4AMWjHs?format=jpg&name=large)  
 
 **Note:** If you're unsure which firmware version you have, try the xStation button combination **Select + Cross + R2 + L2**.  
-If the PlayStation resets then you have V1.2, if not then you have V1.1.
+If the PlayStation resets then you have V1.2, if not then you have V1.1.  
