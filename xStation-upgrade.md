@@ -6,7 +6,7 @@ I personally use a PICKit3 to flash the 16F18325 microcontroller, but use whatev
 
 If you're unable to upgrade then the below schematic is a hardware solution to add support for the xStation to V1.1 firmware.  
 This will extend the V1.1 reset pulse to be over 2s which is what the xStation needs to go back to the menu.  
-![](https://raw.githubusercontent.com/pyroesp/PlayStation-1-Reset-Mod/master/schematic%20and%20pcb/pulse%20extender/pulse%20extender.PNG)  
+![](https://raw.githubusercontent.com/pyroesp/PlayStation-1-Reset-Mod/master/pictures/pulse%20extender/pulse%20extender.PNG)  
 
 
 R2 and C1 can be whatever values as long as the 555 timer is more than 2 seconds.  
@@ -20,9 +20,9 @@ R3 and R4 are 500 Ohm on my test, but 1k should be ok too.
 
 Here's what the PCB looks like. You probably don't need a PCB as large as the test I've built, or a PCB at all, depending on you soldering skills.  
 
-![](https://pbs.twimg.com/media/EoBUqHsXUA4r1ZZ?format=jpg&name=4096x4096)  
+![](https://raw.githubusercontent.com/pyroesp/PlayStation-1-Reset-Mod/master/pictures/pulse%20extender/pulse%20extender%20pcb.jpg)  
 
-![](https://pbs.twimg.com/media/EoBUrF7W4AMWjHs?format=jpg&name=large)  
+![](https://raw.githubusercontent.com/pyroesp/PlayStation-1-Reset-Mod/master/pictures/pulse%20extender/pulse%20extender%20scope.jpg)  
 
 **Note:** If you're unsure which firmware version you have, try the xStation button combination **Select + Cross + R2 + L2**.  
 If the PlayStation resets then you have V1.2, if not then you have V1.1.  
