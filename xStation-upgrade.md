@@ -12,6 +12,8 @@ This will extend the V1.1 reset pulse to be over 2s which is what the xStation n
 R2 and C1 can be whatever values as long as the 555 timer is more than 2 seconds.  
 Here's a link where you can calculate the values : [https://allaboutcircuits.com/tools/555-timer-monostable-circuit/](https://allaboutcircuits.com/tools/555-timer-monostable-circuit/)  
 
+The 555 needs to be one that works on 3.5V, like the TLC555C you see below.  
+
 The transistor is just a jellybean NPN: BC547, S9014, ... I've used an S9014 because that's what I had on hand.  
 
 R3 and R4 are 500 Ohm on my test, but 1k should be ok too.  
