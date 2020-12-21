@@ -13,7 +13,13 @@ Anyone contributing to this mod is in no way responsible to whatever happens to 
 You do this at your own risk.  
 If you don't know what you're doing, go to someone that does.   
 
-Do **NOT** reset whilst you're saving data. If you do, you'll most likely corrupt your game save and/or your memory card.  
+## Save Game
+The reset mod has no memory card access detection mechanism.  
+As such, I do **NOT** recommend to reset whilst you're saving data.  
+Best case scenario nothing bad happens to the memory card.  
+Bad case scenario, the save game is corrupted.  
+Worst case scenario, your whole memory card is corrupted.  
+
 You have been warned.   
 
 ## Table of Contents
