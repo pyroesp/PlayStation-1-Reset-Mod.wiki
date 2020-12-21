@@ -4,7 +4,7 @@ For those that can, I suggest upgrading to the newer firmware V1.2.
 I personally use a PICKit3 to flash the 16F18325 microcontroller, but use whatever method you have.  
 **You need to disconnect the 3.5V from the PlayStation before upgrading it.**  
 
-If you're going to upgrade, take a look at the [How to make?](https://github.com/pyroesp/PlayStation-1-Reset-Mod/wiki/How-to-make%3F) page.  
+If you're going to upgrade the firmware, take a look at the [How to make?](https://github.com/pyroesp/PlayStation-1-Reset-Mod/wiki/How-to-make%3F) page.  
 
 If you're unable to upgrade then the below schematic is a hardware solution to add support for the xStation to V1.1 firmware.  
 This will extend the V1.1 reset pulse to be over 2s which is what the xStation needs to go back to the menu.  
