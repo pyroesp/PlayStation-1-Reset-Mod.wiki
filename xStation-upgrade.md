@@ -25,6 +25,8 @@ I'll let you figure out where to best place this inside the PlayStation.
 
 ![](https://raw.githubusercontent.com/pyroesp/PlayStation-1-Reset-Mod/master/pictures/pulse%20extender/pulse%20extender%20pcb.jpg)  
 
+In the picture below you can see the short blue pulse being sent by my V1.1 reset mod.  
+The yellow pulse is the extended reset pulse thanks to the 555.  
 ![](https://raw.githubusercontent.com/pyroesp/PlayStation-1-Reset-Mod/master/pictures/pulse%20extender/pulse%20extender%20scope.jpg)  
 
 If there's any questions about this feel free to contact me on twitter.  
