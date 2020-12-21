@@ -13,10 +13,10 @@ Here's a non-exhaustive list of images showing where to solder the mod contacts 
 * [PU-18 by Damn-Deal-Done](https://raw.githubusercontent.com/pyroesp/PlayStation-1-Reset-Mod/master/pictures/guide/playstation-igr-scph-550x-pu-18.jpg)  
 * [PU-20 by Damn-Deal-Done](https://raw.githubusercontent.com/pyroesp/PlayStation-1-Reset-Mod/master/pictures/guide/playstation-igr-scph-700x-pu-20.jpg)  
 * [PU-22 by Damn-Deal-Done](https://raw.githubusercontent.com/pyroesp/PlayStation-1-Reset-Mod/master/pictures/guide/playstation-igr-scph-750x-pu-22.jpg)  
+* [PU-23 by Damn-Deal-Done](https://raw.githubusercontent.com/pyroesp/PlayStation-1-Reset-Mod/master/pictures/guide/playstation-igr-scph-900x-pu-23.jpg)  
 
-***Note**: At the time of writing these guides have not been verified yet.
 
-If your model is not listed above, you can try to follow this picture showing the pinout of the flat flex cable connector to the controller board, to find suitable connections for the mod.
+If your model is not listed above, you can try to follow this picture showing the pinout of the flat flex cable connector to the controller board to find suitable connections for the mod.
 
 ![controller pin map](https://raw.githubusercontent.com/pyroesp/PlayStation-1-Reset-Mod/master/pictures/guide/playstation-controller-pin-map.jpg)
 *Image by Damn-Deal-Done
